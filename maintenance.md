@@ -24,3 +24,9 @@ Use `pytest` as an example:
 ```shell
 $ uv add --dev 'pytest>=9.0.3'
 ```
+
+## Issues
+- `pytests/test_simple_output.py`:
+  - in `test_output`/`get_tesxt`, `readline()` will block forever if the process doesn't write
+    a newline.  A timeout-aware read (e.g. using select or setting a read timeout) would make
+    the test more robust against a hung server.
