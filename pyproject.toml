@@ -23,4 +23,3 @@ example-cmd = "test_util:main"
 dev = [
     "pytest>=8.4.1",
 ]
-
