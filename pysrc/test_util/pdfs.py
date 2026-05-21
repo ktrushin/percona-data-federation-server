@@ -1,8 +1,9 @@
 import subprocess
 
+
 class Pdfs:
-    def __init__(self, *args):
-        self.command = ['./target/debug/percona-data-federation-server'] + list(args)
+    def __init__(self, *args: str):
+        self.command = ["./target/debug/percona-data-federation-server"] + list(args)
         self.process = None
 
     def start(self):
@@ -11,7 +12,7 @@ class Pdfs:
                 self.command,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
-                text=True # For text output
+                text=True,  # For text output
             )
         else:
             print("Process already started.")
@@ -22,5 +23,5 @@ class Pdfs:
     def stop(self):
         if self.process:
             self.process.terminate()
-            self.process.wait()
+            _ = self.process.wait()
             self.process = None
