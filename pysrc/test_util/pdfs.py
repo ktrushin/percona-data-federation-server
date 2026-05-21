@@ -12,7 +12,7 @@ class Pdfs:
                 self.command,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
-                text=True,  # For text output
+                text=True,
             )
         else:
             print("Process already started.")
