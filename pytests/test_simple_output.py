@@ -9,6 +9,7 @@ def test_output():
 
     line = p.process.stdout.readline()
 
-    assert line.rstrip() == '{"value":29}'
-
-    p.stop()
+    try:
+        assert line.rstrip() == '{"value":29}'
+    finally:
+        p.stop()
