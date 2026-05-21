@@ -18,3 +18,9 @@ $ uv python pin 3.14
 $ uv lock
 $ uv sync
 ```
+
+## Upgrade a dependency to the latest version
+Use `pytest` as an example:
+```shell
+$ uv add --dev 'pytest>=9.0.3'
+```
