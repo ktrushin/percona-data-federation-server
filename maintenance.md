@@ -15,7 +15,7 @@ $ uv run pytest pytests/
 ```shell
 $ uv python list
 $ uv python pin 3.14
-$ uv lock
+$ uv lock --upgrade
 $ uv sync
 ```
 
